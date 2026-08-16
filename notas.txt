@@ -2,3 +2,4 @@ Hola, soy Avril
 Estoy probando y practicando a usar la terminal.
 
 Esto es un mensaje que me recomendó chatgpt q haga
+Prueba 2
